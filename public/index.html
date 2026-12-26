@@ -8,6 +8,116 @@
 </head>
 <body>
 
+  <!-- SPRITE DE NAIPES ESPAÑOLES: PALOS, ORO Y PAPEL (reutilizado por todas las cartas) -->
+  <svg class="naipes-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <radialGradient id="g-papel" cx="50%" cy="42%" r="78%">
+        <stop offset="0%" stop-color="#fffdf7"/>
+        <stop offset="68%" stop-color="#fbf4e4"/>
+        <stop offset="100%" stop-color="#ecdfc4"/>
+      </radialGradient>
+      <linearGradient id="g-oro" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff7b8"/>
+        <stop offset="35%" stop-color="#f7cf3f"/>
+        <stop offset="72%" stop-color="#d99a12"/>
+        <stop offset="100%" stop-color="#9a6208"/>
+      </linearGradient>
+      <linearGradient id="g-oro-fig" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff3a6"/>
+        <stop offset="45%" stop-color="#f2c14e"/>
+        <stop offset="100%" stop-color="#b47a12"/>
+      </linearGradient>
+      <linearGradient id="g-copa" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f05252"/>
+        <stop offset="45%" stop-color="#c81e1e"/>
+        <stop offset="100%" stop-color="#7f1d1d"/>
+      </linearGradient>
+      <linearGradient id="g-espada" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#dbeafe"/>
+        <stop offset="40%" stop-color="#93c5fd"/>
+        <stop offset="72%" stop-color="#3b82f6"/>
+        <stop offset="100%" stop-color="#1e40af"/>
+      </linearGradient>
+      <linearGradient id="g-basto" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#d9f99d"/>
+        <stop offset="40%" stop-color="#84cc16"/>
+        <stop offset="76%" stop-color="#4d7c0f"/>
+        <stop offset="100%" stop-color="#365314"/>
+      </linearGradient>
+    </defs>
+
+    <!-- ORO: moneda de doblón con estrella de ocho puntas -->
+    <symbol id="ico-oro" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="18.8" fill="#8a5608" stroke="#422006" stroke-width="1"/>
+      <circle cx="20" cy="2.8" r="1.35" fill="#fef3c7"/>
+      <circle cx="32.16" cy="7.84" r="1.35" fill="#fef3c7"/>
+      <circle cx="37.2" cy="20" r="1.35" fill="#fef3c7"/>
+      <circle cx="32.16" cy="32.16" r="1.35" fill="#fef3c7"/>
+      <circle cx="20" cy="37.2" r="1.35" fill="#fef3c7"/>
+      <circle cx="7.84" cy="32.16" r="1.35" fill="#fef3c7"/>
+      <circle cx="2.8" cy="20" r="1.35" fill="#fef3c7"/>
+      <circle cx="7.84" cy="7.84" r="1.35" fill="#fef3c7"/>
+      <circle cx="20" cy="20" r="15.2" fill="url(#g-oro)" stroke="#5c3a06" stroke-width="1.1"/>
+      <circle cx="20" cy="20" r="12.7" fill="none" stroke="#7c4a08" stroke-width="0.9" stroke-dasharray="1.6 1.2"/>
+      <path d="M30.4 20 L24.62 21.91 L27.35 27.35 L21.91 24.62 L20 30.4 L18.09 24.62 L12.65 27.35 L15.38 21.91 L9.6 20 L15.38 18.09 L12.65 12.65 L18.09 15.38 L20 9.6 L21.91 15.38 L27.35 12.65 L24.62 18.09 Z" fill="#fff3a6" stroke="#8a5608" stroke-width="0.9" stroke-linejoin="round"/>
+      <circle cx="20" cy="20" r="3.5" fill="#b45309" stroke="#5c3a06" stroke-width="0.8"/>
+      <circle cx="19" cy="19" r="1.1" fill="#fef3c7" opacity="0.85"/>
+    </symbol>
+
+    <!-- COPA: cáliz dorado con joyas y vientre rojo -->
+    <symbol id="ico-copa" viewBox="0 0 40 40">
+      <path d="M7 9 C8 18 14 23 20 24.2 C26 23 32 18 33 9 Z" fill="url(#g-copa)" stroke="#4a1208" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M11 9.5 C11.8 15.5 15.2 19.5 17.6 21.2 M29 9.5 C28.2 15.5 24.8 19.5 22.4 21.2" fill="none" stroke="#facc15" stroke-width="1" opacity="0.9" stroke-linecap="round"/>
+      <line x1="20" y1="9.5" x2="20" y2="23" stroke="#facc15" stroke-width="1" opacity="0.9"/>
+      <circle cx="15.2" cy="15.3" r="1.6" fill="#fde68a" opacity="0.75"/>
+      <circle cx="25" cy="15.3" r="1.6" fill="#fde68a" opacity="0.75"/>
+      <path d="M4 6.8 Q20 3.2 36 6.8 L34.4 10.8 Q20 8.2 5.6 10.8 Z" fill="url(#g-oro)" stroke="#4a2607" stroke-width="1.15" stroke-linejoin="round"/>
+      <circle cx="8.4" cy="7.7" r="1.25" fill="#1d4ed8" stroke="#422006" stroke-width="0.5"/>
+      <circle cx="14.25" cy="7.25" r="1.3" fill="#dc2626" stroke="#422006" stroke-width="0.5"/>
+      <circle cx="20" cy="7.1" r="1.35" fill="#1d4ed8" stroke="#422006" stroke-width="0.5"/>
+      <circle cx="25.75" cy="7.25" r="1.3" fill="#dc2626" stroke="#422006" stroke-width="0.5"/>
+      <circle cx="31.6" cy="7.7" r="1.25" fill="#1d4ed8" stroke="#422006" stroke-width="0.5"/>
+      <rect x="18.6" y="23.2" width="2.8" height="5" fill="url(#g-oro)" stroke="#4a2607" stroke-width="0.95"/>
+      <ellipse cx="20" cy="27.4" rx="4.2" ry="1.8" fill="url(#g-oro)" stroke="#4a2607" stroke-width="0.95"/>
+      <path d="M18.8 28.6 L18.8 32.4 H21.2 V28.6 Z" fill="#d99a12" stroke="#4a2607" stroke-width="0.85"/>
+      <path d="M11.2 32.2 Q20 30.2 28.8 32.2 L30.8 35 Q20 33 9.2 35 Z" fill="url(#g-oro)" stroke="#4a2607" stroke-width="1"/>
+      <path d="M8.2 35.2 Q20 33.2 31.8 35.2 L33.4 37.6 Q20 39.6 6.6 37.6 Z" fill="url(#g-oro)" stroke="#4a2607" stroke-width="1"/>
+    </symbol>
+
+    <!-- ESPADA: hoja de acero azul, guarnición dorada y empuñadura roja -->
+    <symbol id="ico-espada" viewBox="0 0 40 40">
+      <path d="M20 1.5 L24.3 8.2 L23.2 26.5 H16.8 L15.7 8.2 Z" fill="url(#g-espada)" stroke="#172554" stroke-width="1.1" stroke-linejoin="round"/>
+      <line x1="20" y1="5" x2="20" y2="25.2" stroke="#bfdbfe" stroke-width="0.95" opacity="0.9"/>
+      <path d="M20 2.4 L17.1 8.4 L17.7 24.8" fill="none" stroke="#f0f9ff" stroke-width="0.65" opacity="0.85"/>
+      <path d="M8 27 Q14 31 20 28 Q26 31 32 27 L31.2 30.8 Q26 34 20 31.2 Q14 34 8.8 30.8 Z" fill="url(#g-oro)" stroke="#4a2607" stroke-width="1.1" stroke-linejoin="round"/>
+      <circle cx="9.2" cy="28.9" r="1.2" fill="#fde68a" stroke="#4a2607" stroke-width="0.6"/>
+      <circle cx="30.8" cy="28.9" r="1.2" fill="#fde68a" stroke="#4a2607" stroke-width="0.6"/>
+      <path d="M18.2 31 H21.8 L21.4 36.2 H18.6 Z" fill="#b91c1c" stroke="#450a0a" stroke-width="1"/>
+      <path d="M18.4 32.6 H21.6 M18.5 34.5 H21.5" stroke="#fbbf24" stroke-width="0.6"/>
+      <circle cx="20" cy="37.2" r="2.2" fill="url(#g-oro)" stroke="#4a2607" stroke-width="1"/>
+      <circle cx="19.4" cy="36.6" r="0.55" fill="#fff7cc" opacity="0.9"/>
+    </symbol>
+
+    <!-- BASTO: tronco nudoso verde con brote y cinta roja -->
+    <symbol id="ico-basto" viewBox="0 0 40 40">
+      <path d="M11.5 36.5 C10.5 33 13 31 14 28 C15.5 23.5 20 22.5 20.5 18 C21 14 24 12 24.5 8 C24.8 5.5 26.5 3.5 28.5 4.5 C30.5 5.5 30 8.5 29 11 C27.8 14 26.5 15.5 26 19 C25.2 23.5 21.5 25 21 29.5 C20.5 33 17.5 35 17 38.5 C15 39.5 12.2 38.5 11.5 36.5 Z" fill="url(#g-basto)" stroke="#24330a" stroke-width="1.15" stroke-linejoin="round"/>
+      <ellipse cx="27.4" cy="6.7" rx="2.5" ry="1.9" transform="rotate(32 27.4 6.7)" fill="#ecfccb" stroke="#365314" stroke-width="0.8"/>
+      <ellipse cx="27.4" cy="6.7" rx="1.1" ry="0.75" transform="rotate(32 27.4 6.7)" fill="none" stroke="#65a30d" stroke-width="0.6"/>
+      <path d="M16.5 35.2 C17.8 31 18 27.5 17.2 23.5 M22.6 27.2 C23 23 22.5 19.8 24 16 M26.4 14.2 C26.6 12 27.2 10 28 8.2" fill="none" stroke="#365314" stroke-width="0.65" opacity="0.75" stroke-linecap="round"/>
+      <ellipse cx="17.8" cy="29" rx="2.1" ry="2.8" transform="rotate(-18 17.8 29)" fill="#d9f99d" stroke="#365314" stroke-width="0.8"/>
+      <ellipse cx="17.9" cy="29" rx="0.95" ry="1.45" transform="rotate(-18 17.9 29)" fill="#24330a"/>
+      <ellipse cx="23.5" cy="17.4" rx="1.55" ry="2.1" transform="rotate(14 23.5 17.4)" fill="#d9f99d" stroke="#365314" stroke-width="0.7"/>
+      <ellipse cx="23.5" cy="17.4" rx="0.65" ry="1" transform="rotate(14 23.5 17.4)" fill="#24330a"/>
+      <path d="M24.8 21.5 Q28 23.4 30.8 20.4" fill="none" stroke="#365314" stroke-width="1" stroke-linecap="round"/>
+      <path d="M28.4 21.8 Q31.5 19.2 33 21.4 Q30.7 23.8 28.4 21.8 Z" fill="#86efac" stroke="#166534" stroke-width="0.7"/>
+      <path d="M27.2 22.8 Q27.4 25.4 30 25.6 Q29.8 23.2 27.2 22.8 Z" fill="#86efac" stroke="#166534" stroke-width="0.7"/>
+      <path d="M14.6 24 Q19 26.6 24.7 22.3 L25.2 25.4 Q19.5 29.7 15.7 27.1 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M16.3 27.2 L12.8 32.4 L15.7 33 L18.2 28.2 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M17.6 28.3 L17.3 34 L19.9 33.3 L19.8 28 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M17.5 24.5 Q20 25.6 22.5 24.4" fill="none" stroke="#fde68a" stroke-width="0.7" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
   <!-- PANTALLA DE LOGIN -->
   <div id="auth-screen" class="auth-container">
     <div class="auth-box">

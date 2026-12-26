@@ -222,80 +222,37 @@ body { background: #14110f; color: #f5f5f4; height: 100vh; overflow: hidden; }
   font-weight: 700;
 }
 
-/* NAIPES ESPAÑOLES ESTILO BARAJA CASTELLANA CLÁSICA */
-.mis-cartas { display: flex; justify-content: center; gap: 16px; min-height: 146px; }
+/* NAIPES ESPAÑOLES · BARAJA CASTELLANA CLÁSICA */
+.naipes-sprite { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+
+.mis-cartas {
+  display: flex; justify-content: center; align-items: flex-end;
+  gap: 16px; min-height: 150px; padding: 4px 0 2px;
+}
 
 .carta-espanola {
+  position: relative; flex: 0 0 auto;
   width: 98px; height: 144px;
-  background: #ffffff;
-  border-radius: 9px;
-  padding: 4px;
-  border: 1px solid #cbd5e1;
-  box-shadow: 0 5px 14px rgba(0,0,0,0.65);
+  border-radius: 8px;
+  background: #fdf8ec;
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.65), 0 1px 0 rgba(255,255,255,0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
   user-select: none;
 }
 .carta-espanola:hover {
-  transform: translateY(-10px) rotate(-1.5deg);
-  box-shadow: 0 14px 24px rgba(0,0,0,0.85), 0 0 12px rgba(250, 204, 21, 0.55);
+  transform: translateY(-12px) rotate(-1.2deg);
+  box-shadow: 0 17px 28px rgba(0,0,0,0.82), 0 0 16px rgba(250, 204, 21, 0.55);
 }
 
 .naipe-borde-exterior {
   width: 100%; height: 100%;
-  border: 1.4px solid #1e293b;
-  border-radius: 5px;
-  position: relative;
-  display: flex; flex-direction: column; justify-content: space-between;
-  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fdf8ec;
 }
-
-.naipe-borde-exterior::before,
-.naipe-borde-exterior::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  height: 3px;
-  background: #ffffff;
-  z-index: 2;
-}
-.naipe-borde-exterior::before { top: -2px; }
-.naipe-borde-exterior::after { bottom: -2px; }
-
-.pinta-oro::before, .pinta-oro::after { display: none; }
-.pinta-copa::before, .pinta-copa::after { width: 10px; }
-.pinta-espada::before, .pinta-espada::after {
-  width: 24px;
-  background: linear-gradient(90deg, #fff 0%, #fff 35%, #1e293b 35%, #1e293b 65%, #fff 65%, #fff 100%);
-}
-.pinta-basto::before, .pinta-basto::after {
-  width: 34px;
-  background: linear-gradient(90deg, #fff 0%, #fff 20%, #1e293b 20%, #1e293b 40%, #fff 40%, #fff 60%, #1e293b 60%, #1e293b 80%, #fff 80%, #fff 100%);
-}
-
-.naipe-esquina-sup {
-  position: absolute; top: 3px; left: 5px;
-  z-index: 3; line-height: 1;
-}
-.naipe-esquina-inf {
-  position: absolute; bottom: 3px; right: 5px;
-  z-index: 3; line-height: 1;
-  transform: rotate(180deg);
-}
-.naipe-num {
-  font-family: 'Times New Roman', Georgia, serif;
-  font-size: 0.88rem;
-  font-weight: 900;
-  color: #0f172a;
-}
-
-.naipe-centro {
-  width: 100%; height: 100%;
-  display: flex; justify-content: center; align-items: center;
-  padding: 2px;
-}
-.naipe-svg { width: 84px; height: 128px; }
+.naipe-centro { width: 100%; height: 100%; display: block; }
+.naipe-svg { width: 100%; height: 100%; display: block; }
 
 /* SIDEBAR: ANOTADOR DE FÓSFOROS + VOZ + CHAT */
 .sidebar { display: flex; flex-direction: column; background: #1c1917; border-left: 1px solid #44403c; min-height: 0; }
